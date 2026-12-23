@@ -1,0 +1,2 @@
+# wi
+ai learning
